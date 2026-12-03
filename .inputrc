@@ -1,0 +1,13 @@
+# History auto-complete with arrows
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+
+# Enable and Show Vi mode and change cursor depending on mode
+set editing-mode vi
+set show-mode-in-prompt on
+set vi-cmd-mode-string "\1\e[2 q\2"
+set vi-ins-mode-string "\1\e[6 q\2"
+
+# Vi mode in bash has a default 500ms delay when switching modes
+# To speed up this delay add - set keyseq-timeout n - where n is a low value > 0. (n default is 500)
+set keyseq-timeout 50
