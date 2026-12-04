@@ -34,3 +34,6 @@ eval "$(zoxide init bash)"
 
 # Moved this option to .inputrc to live with the other command line vi settings
 #set -o vi
+
+export EDITOR=nvim
+export VISUAL=nvim
