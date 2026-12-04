@@ -19,10 +19,11 @@ config.color_scheme = "AdventureTime"
 config.colors = { background = "#1e1e2e" }
 
 -- *** Plugins Configuration ***
+local logname = os.getenv("LOGNAME")
 local function checkDir(x)
     if x == "home" then
         x = "🏠"
-    elseif x == "dandarin2" then
+    elseif x == logname then
         x = "~"
     end
     return x
