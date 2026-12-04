@@ -27,7 +27,7 @@ fi
 unset rc
 
 source ~/.bash_aliases
-source /home/dandarin2/dev/cpp/Vulkan/1.4.363.1/setup-env.sh
+source $HOME/dev/cpp/Vulkan/1.4.363.1/setup-env.sh
 
 eval "$(starship init bash)"
 eval "$(zoxide init bash)"
