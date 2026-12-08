@@ -37,3 +37,20 @@ eval "$(zoxide init bash)"
 
 export EDITOR=nvim
 export VISUAL=nvim
+
+#if [[ $WEZTERM_PANE > 0 ]]; then
+#    echo "$WEZTERM_PANE"
+#fi
+
+source "$HOME/myscripts/tyrone-biggums"
+
+on_last_terminal() 
+{
+    local count
+    count=$(pgrep -xcu "$USER" bash)
+    if [[ "$count" -le 2 ]]; then
+        sandman
+    fi
+}
+
+trap on_last_terminal EXIT
