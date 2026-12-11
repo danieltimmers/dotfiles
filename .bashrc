@@ -42,7 +42,9 @@ export VISUAL=nvim
 #    echo "$WEZTERM_PANE"
 #fi
 
-source "$HOME/myscripts/tyrone-biggums"
+if [[ $- == *i* ]]; then
+    source "$HOME/myscripts/tyrone-biggums"
+fi
 
 on_last_terminal() 
 {
