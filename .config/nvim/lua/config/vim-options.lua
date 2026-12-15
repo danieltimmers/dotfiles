@@ -14,10 +14,12 @@ vim.opt.shiftwidth = 4                 -- comment
 vim.opt.smartindent = true             -- comment
 vim.opt.clipboard = "unnamedplus"      -- comment
 vim.opt.scrolloff = 999                -- comment
-vim.opt.virtualedit = "block"          -- comment
+vim.opt.virtualedit = "all,block,onemore"  --"block,onemore"  -- comment
 vim.opt.inccommand = "split"           -- comment
 vim.opt.ignorecase = true              -- comment
 vim.opt.smartcase = true               -- comment
 vim.opt.termguicolors = true           -- comment
-
+--vim.opt.colorcolumn = "40,80"
+vim.opt.cursorline = true
+vim.opt.cursorcolumn = true
 
